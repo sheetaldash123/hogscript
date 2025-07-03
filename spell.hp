@@ -1,0 +1,25 @@
+accio sys
+
+expecto cast_spell():
+    lumos True:
+        patronus("✨ A spark flies from your wand!")
+        wingardium leviosa
+    nox:
+        patronus("💨 Nothing happens...")
+        avada kedavra
+
+expecto countdown():
+    patronus("🔮 Focusing magic energy...")
+    reducio i in range(3, 0, -1):
+        patronus(i)
+    wingardium leviosa
+
+expecto main():
+    countdown()
+    cast_spell()
+
+main()
+
+
+
+
