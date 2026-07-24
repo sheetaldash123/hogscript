@@ -1,8 +1,6 @@
 def patronus(msg):
     print(msg)
 
-import sys
-
 
 def cast_spell():
     if True:
